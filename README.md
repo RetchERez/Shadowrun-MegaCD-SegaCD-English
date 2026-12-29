@@ -193,3 +193,7 @@ v1.4 Final
 By RetchERezzed | Unofficial, machine-assisted fan translation
 Shadowrun and related trademarks belong to their respective owners
 Use a lawfully obtained original Japanese disc image
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
